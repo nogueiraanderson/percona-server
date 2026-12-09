@@ -1,0 +1,13 @@
+# Probe for Actions event policy behaviour. Throwaway branch, never merge.
+name: build-chain
+
+on:
+  workflow_call:
+
+permissions: {}
+
+jobs:
+  called:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "called workflow started, event name is ${{ github.event_name }}"
